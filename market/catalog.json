@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "name": "FoxPlay 插件市场",
+  "description": "FoxPlay 免签名本体与全量明文插件市场（支持免签直装 .koreplugin 与 SDK .unsigned.zip）。",
+  "updatedAt": "2026-12-25T17:40:57Z",
+  "mirrors": [
+    {
+      "name": "GH Proxy · com",
+      "prefix": "https://gh-proxy.com/"
+    },
+    {
+      "name": "GH Proxy · org",
+      "prefix": "https://gh-proxy.org/"
+    }
+  ],
+  "entries": [
+    {
+      "id": "host",
+      "name": "FoxPlay 本体",
+      "kind": "host",
+      "description": "应用本体与免签名插件管理。",
+      "category": "本体",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "all",
+          "url": "./packages/host/1.0.0/all/FoxPlay-mobile-universal-v1.0.0.apk",
+          "size": 16448269,
+          "sha256": "ec4e971b090e79934eb0757950e6ed8271414a2bc1cb7f28fffb7139cb89952f",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "versionCode": 1006000,
+          "minSdk": 26,
+          "hostApi": 1
+        }
+      ],
+      "icon": "./icons/host.png"
+    },
+    {
+      "id": "ui",
+      "name": "FoxPlay 界面",
+      "kind": "plugin",
+      "description": "浏览首页、搜索、详情、播放编排与设置界面。",
+      "category": "界面",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.0/arm64-v8a/ui-arm64-v8a-v1.0.0.koreplugin",
+          "size": 5442459,
+          "sha256": "8edb5e4271dd7cb9b409b20d1a2b2a608f88a5f5caa26a9ad7f2446004b5b55c",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.0/armeabi-v7a/ui-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5442134,
+          "sha256": "41117f21766f84bfd6b5d4565165388d9a14b0d62e70642b1154a98953b18873",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/ui.png"
+    },
+    {
+      "id": "media3",
+      "name": "Media3 / Exo 播放器",
+      "kind": "plugin",
+      "description": "Media3 (ExoPlayer) 播放内核，支持短剧、杜比视界与多音轨字幕。",
+      "category": "播放器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/media3/1.0.0/arm64-v8a/media3-arm64-v8a-v1.0.0.koreplugin",
+          "size": 14067764,
+          "sha256": "611c9bcc97c99eab0a5b6ecb7e749c780d94758b35fb419d729d5431bdaf08e9",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/media3/1.0.0/armeabi-v7a/media3-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 13426479,
+          "sha256": "e5c6110e8c9f687bf8181732149f5d2d8bdc4fd9ef48fc9b178f78496230a922",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/media3.png"
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放器",
+      "kind": "plugin",
+      "description": "IJK 播放内核。",
+      "category": "播放器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/ijk/1.0.0/arm64-v8a/ijk-arm64-v8a-v1.0.0.koreplugin",
+          "size": 6225072,
+          "sha256": "fb3daae71197f97a7645208f785d75ccf62cb860d5598bc82d6c1f5b18715424",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ijk/1.0.0/armeabi-v7a/ijk-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5808132,
+          "sha256": "86579a8d19811629316269daa6181e7e1b30e9f8ab06d1cf45244612ff69d1d7",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/ijk.png"
+    },
+    {
+      "id": "mpv",
+      "name": "MPV 播放内核",
+      "kind": "plugin",
+      "description": "内置 libmpv + libplacebo (gpu-next) + libass 全能播放内核，支持杜比视界/HDR色调映射、硬解与 ASS 特效字幕。",
+      "category": "播放器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/mpv/1.0.0/arm64-v8a/mpv-arm64-v8a-v1.0.0.koreplugin",
+          "size": 12540836,
+          "sha256": "6e17220c3a898177913f15ae8962239149770b795661e2eadc822ce5688a83a6",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/mpv/1.0.0/armeabi-v7a/mpv-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 12063011,
+          "sha256": "03357398e9bd47641691106d7ad2bea083c6382dd2f9088b4beefdd649430a07",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "description": "JAR 站源爬虫运行环境。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/java/1.0.0/arm64-v8a/java-arm64-v8a-v1.0.0.koreplugin",
+          "size": 13904,
+          "sha256": "583addd3180256594a1caf2a3de4a70fac9452df3d4a3a4261cc16210765d2d1",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/java/1.0.0/armeabi-v7a/java-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 13905,
+          "sha256": "47a905a2b3372f92c3002ee9d6107d8c8ae8bb343a5c298560a0ecabf5eafb9b",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/java.png"
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "QuickJS JavaScript 脚本运行环境。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/quickjs/1.0.0/arm64-v8a/quickjs-arm64-v8a-v1.0.0.koreplugin",
+          "size": 924334,
+          "sha256": "26266544ef94ca73dd3977a3aac2412f13dba61b4c946ee0933c3e43dfa9cdaa",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/quickjs/1.0.0/armeabi-v7a/quickjs-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 875289,
+          "sha256": "1e077205d2c6383d9efddd51140c7a502e99079a50f9d655a28583ac5569f281",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/quickjs.png"
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "Python 3.10 爬虫脚本运行环境。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/python/1.0.0/arm64-v8a/python-arm64-v8a-v1.0.0.koreplugin",
+          "size": 12929726,
+          "sha256": "09d43914316063f5d04f525977f5363d73bff56866381715157f41b2939205a4",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/python/1.0.0/armeabi-v7a/python-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 12276226,
+          "sha256": "b46bac9e9768e1bbf3a401e815ca4f82a532305b2e3d011ab4f2af176a48c889",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/python.png"
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "嵌入式 Node.js 运行环境。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/node/1.0.0/arm64-v8a/node-arm64-v8a-v1.0.0.koreplugin",
+          "size": 36903655,
+          "sha256": "b3d4c3f17335210a6a4aa2f115827359a7b0bfe52ed5e8882b02913010c07251",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/node/1.0.0/armeabi-v7a/node-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 35933153,
+          "sha256": "329f3de329005064497b425918d9ad19a98c5567521e795b2942edd3a069c3c6",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/node.png"
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/zhuiju/1.0.0/arm64-v8a/zhuiju-arm64-v8a-v1.0.0.koreplugin",
+          "size": 633641,
+          "sha256": "4cabedc32fbd431ad32657572f2c642a6e874b062e0e08e25d5cd851add21d1b",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/zhuiju/1.0.0/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 633642,
+          "sha256": "a93609760c8cb2a3d6dbcc5e92afb42843ccdf069fcad72f89674a0d11e6c573",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/zhuiju.png"
+    },
+    {
+      "id": "emby",
+      "name": "Emby / Jellyfin",
+      "kind": "plugin",
+      "description": "Emby 与 Jellyfin 私有媒体库客户端：支持多服务器切换、Quick Connect 登录、原画直连与转码播放、外挂字幕、继续观看及播放进度双向同步。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/emby/1.0.0/arm64-v8a/emby-arm64-v8a-v1.0.0.koreplugin",
+          "size": 279695,
+          "sha256": "ef669db7fcb87a2cc35e9966111bb9222fcbf9830421111f9ef8340c49386f06",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/emby/1.0.0/armeabi-v7a/emby-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 279696,
+          "sha256": "740cfef6df690f3b09ca91e354306cb77c9b83003facf8ded050364646902205",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "kind": "plugin",
+      "description": "多源聚合音乐与后台听歌：支持网易云/QQ音乐官方账号登录、Navidrome私有云及自定义JS/JSON音源脚本换源。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/music/1.0.0/arm64-v8a/music-arm64-v8a-v1.0.0.koreplugin",
+          "size": 345094,
+          "sha256": "788684041f82b24e0078b299e865544215c64ef6c95f5902684894fb1b117554",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/music/1.0.0/armeabi-v7a/music-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 345094,
+          "sha256": "788780f3e5d033f2b87b453796f024a5929e4258ce4e864a99fbc27949bb409e",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/webpages/1.0.0/arm64-v8a/webpages-arm64-v8a-v1.0.0.koreplugin",
+          "size": 110386,
+          "sha256": "bd0219a28e6759fae90774f754dd0d1d15a0de0e7ae1bb0a870bde1436ff6912",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/webpages/1.0.0/armeabi-v7a/webpages-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 110387,
+          "sha256": "852d452a62ba29bb2abb1ab03ee4cbf6251b1d4f3ff659a44ddebe8a2dec39ce",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/webpages.png"
+    },
+    {
+      "id": "ssh",
+      "name": "SSH 管理",
+      "kind": "plugin",
+      "description": "管理多台 SSH 主机、使用交互终端、监控系统资源、浏览和传输文件、编辑代码及管理 Docker 容器。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/ssh/1.0.0/arm64-v8a/ssh-arm64-v8a-v1.0.0.koreplugin",
+          "size": 630202,
+          "sha256": "fdb0039ce43778b4ec8c727eaf79bdd54d132d5d0911ac3f5a8a3057eaab6bcc",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ssh/1.0.0/armeabi-v7a/ssh-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 630203,
+          "sha256": "f93b5d9636c8c183e74da63c1e76f1c11662a69fb61999abe3f7f023a3be63e3",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/ssh.png"
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "plugin",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/nodeprojects/1.0.0/arm64-v8a/nodeprojects-arm64-v8a-v1.0.0.koreplugin",
+          "size": 225289,
+          "sha256": "3a733b9f588a62b407619c42b9598bb4cdbaa8cc4f8fe179a89d666f2a818f19",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/nodeprojects/1.0.0/armeabi-v7a/nodeprojects-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 225291,
+          "sha256": "d8fdf5676f80d2bdd2265f1e7f7987747b7fe4b34a2f6b78b6ed92360d90983f",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/nodeprojects.png"
+    },
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/demo/1.0.0/arm64-v8a/demo-arm64-v8a-v1.0.0.koreplugin",
+          "size": 64348,
+          "sha256": "2cd3903bf454b94ae9ea32f2b0544a51196d12e94e6a0f9a7d1d5aab6e9fba7d",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/demo/1.0.0/armeabi-v7a/demo-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 64349,
+          "sha256": "513c76295653aec6dc8b121dc92f4b88abf99fdb6203d7781b2ae2c6a46a652f",
+          "publishedAt": "2026-12-25T17:40:57Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ],
+      "icon": "./icons/demo.png"
+    }
+  ]
+}
